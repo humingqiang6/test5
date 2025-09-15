@@ -1,5 +1,6 @@
 # Compiled and build artifacts
-*.class
+*.pyc
+pycache/
 *.o
 *.obj
 dist/
@@ -23,3 +24,6 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Original rules preserved
+*.log
