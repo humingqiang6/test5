@@ -1,46 +1,44 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
 *.o
 *.obj
 *.exe
 *.dll
 *.so
 *.a
+*.out
+Makefile
+
+# Dependencies and virtual environments
+venv/
+.venv/
+node_modules/
 dist/
 build/
 target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
 .gradle/
 
-# Logs and temp files
+# Python-specific ignores (if applicable to project)
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
 *.swo
 
-# Environment
+# Environment variables
 .env
 .env.local
 .env.*
 
-# Editors and IDEs
+# IDE and editor files
 .vscode/
 .idea/
-*.iml
-
-# System files
 .DS_Store
 Thumbs.db
-
-# Coverage and cache
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
