@@ -1,17 +1,48 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
+*.jar
+*.war
+*.ear
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 dist/
 build/
+target/
+
+# Scala-specific
+.scala_dependencies
+.worksheet
 
 # Dependencies
-node_modules/
-.venv/
-venv/
+.scala/
+.lib/
+.gradle/
+sbt/
+project/target/
+project/project/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+*.iml
+*.iws
+out/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
