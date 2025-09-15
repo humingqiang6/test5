@@ -1,6 +1,4 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.class
 *.o
 *.obj
@@ -8,15 +6,19 @@ __pycache__/
 *.dll
 *.so
 *.a
+*.out
 dist/
 build/
 target/
+.gradle/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-.gradle/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -37,9 +39,5 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Cache
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
+# Original rules preserved
+*.log
