@@ -1,22 +1,6 @@
 # Compiled and build artifacts
-*.pyc
-*.o
-*.obj
-dist/
-build/
+*.pdf
+Rplots.pdf
 
 # Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-
-# Editors
-.vscode/
-.idea/
+r_plots/
