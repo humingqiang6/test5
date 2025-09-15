@@ -1,16 +1,10 @@
-# MATLAB files
-*.m~
+#Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 
-# Temporary files
-*.tmp
-
-# Logs
-*.log
-
-# Environment files
-.env
+#Environment
 .env.local
-.env.*
 
-# Editor files
+#Editors
 .vscode/
