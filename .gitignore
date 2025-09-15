@@ -1,13 +1,16 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
+*.pyc
+__pycache__/
 dist/
 build/
 target/
@@ -17,6 +20,8 @@ node_modules/
 venv/
 .venv/
 .gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -33,14 +38,10 @@ venv/
 .vscode/
 .idea/
 *.iml
+*.iws
+*.ipr
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage and cache
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
+desktop.ini
