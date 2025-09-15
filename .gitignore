@@ -1,46 +1,25 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-dist/
-build/
-target/
+# R project artifacts
+*.pdf
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.gradle/
+# Generated plot files
+r_plots/*.r
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment and logs
 .env
 .env.local
-.env.*
+*.log
+*.tmp
 
-# Editors and IDEs
+# IDE and editor files
 .vscode/
 .idea/
-*.iml
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Cache
-.mypy_cache/
-.pytest_cache/
-htmlcov/
-coverage/
-.coverage
