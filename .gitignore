@@ -1,26 +1,21 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+*.aux
 *.log
-*.tmp
-*.swp
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.dvi
+*.ps
+*.pdf
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.run.xml
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# LaTeX specific
+*.latexmain
+*.vtc
+jRfkAHQA6q.tex_files/
