@@ -1,0 +1,4 @@
+https://www.python.org: Welcome to Python.org
+https://www.github.com: GitHub · Build and ship software on a single, collaborative platform · GitHub
+https://httpbin.org/html: No title found
+https://www.google.com: Google
