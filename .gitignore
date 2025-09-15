@@ -1,10 +1,13 @@
 # Compiled and build artifacts
-*.png
+*.pyc
+pycache/
+dist/
+build/
 
 # Dependencies
-.Rproj.user/
-packrat/
-renv/
+.venv/
+venv/
+node_modules/
 
 # Environment
 .env
@@ -20,6 +23,6 @@ renv/
 *.tmp
 *.swp
 
-# System files
+# System/Environment files
 .DS_Store
 Thumbs.db
