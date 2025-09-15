@@ -24,6 +24,3 @@ node_modules/
 #Editors
 .vscode/
 .idea/
-
-#Database files
-*.db
