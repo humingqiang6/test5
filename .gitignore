@@ -1,9 +1,6 @@
 # Compiled and build artifacts
-*.rb
 *.pyc
 __pycache__/
-*.o
-*.obj
 dist/
 build/
 
@@ -11,16 +8,11 @@ build/
 .venv/
 venv/
 node_modules/
-julia-*/
-zig/
-target/
-.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -30,10 +22,3 @@ target/
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
