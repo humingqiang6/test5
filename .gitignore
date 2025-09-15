@@ -1,5 +1,8 @@
 # Compiled and build artifacts
-*.bas
+*.pyc
+pycache/
+*.o
+*.obj
 dist/
 build/
 
