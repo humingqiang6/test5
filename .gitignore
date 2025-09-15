@@ -1,24 +1,41 @@
 # Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
 *.pyc
 __pycache__/
 dist/
 build/
+target/
 
 # Dependencies
 node_modules/
-
-# Environment
-.env
-.env.local
-
-# Editors
-.vscode/
+venv/
+.venv/
+.m2/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# System files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+
+# OS generated
 .DS_Store
 Thumbs.db
