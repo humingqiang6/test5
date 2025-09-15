@@ -1,10 +1,18 @@
 # Compiled and build artifacts
 *.pyc
-analysis_478.Rhistory
+__pycache__/
+dist/
+build/
 
 # Dependencies
-.Rproj.user/
-renv/
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -13,14 +21,8 @@ renv/
 
 # Editors
 .vscode/
-.Rhistory
-.RData
+.idea/
 
-# OS and system
+# System/Environment files
 .DS_Store
 Thumbs.db
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
