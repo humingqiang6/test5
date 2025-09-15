@@ -1,13 +1,26 @@
 # Compiled and build artifacts
-*.mex*
-*.asv
-*.mat
-*.txt
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
+.idea/
