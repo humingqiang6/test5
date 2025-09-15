@@ -1,0 +1,5 @@
+This is a test file.
+This file is for testing the Perl script.
+The Perl script will count the frequency of each word.
+Word frequency counting is useful for text analysis.
+This is the end of the test file.
