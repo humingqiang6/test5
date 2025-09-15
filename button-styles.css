@@ -1,0 +1,32 @@
+/* Стилизация кнопки с тенью */
+.styled-button {
+  /* Базовые стили */
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  /* Тень */
+  box-shadow: 0 4px 6px rgba(79, 70, 229, 0.2);
+  
+  /* Плавные переходы */
+  transition: all 0.3s ease;
+}
+
+/* Эффект при наведении */
+.styled-button:hover {
+  background-color: #4338ca;
+  box-shadow: 0 6px 8px rgba(79, 70, 229, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Эффект при нажатии */
+.styled-button:active {
+  background-color: #3730a3;
+  box-shadow: 0 2px 4px rgba(79, 70, 229, 0.2);
+  transform: translateY(0);
+}
