@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "data": {
+    "user_id": 12345,
+    "username": "john_doe",
+    "email": "john.doe@example.com",
+    "profile": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "age": 32,
+      "avatar_url": "https://example.com/avatars/john_doe.png"
+    },
+    "posts": [
+      {
+        "id": 1,
+        "title": "My first post",
+        "content": "This is my first post content.",
+        "created_at": "2023-01-15T08:30:00Z"
+      },
+      {
+        "id": 2,
+        "title": "Another day, another post",
+        "content": "Here is some more content.",
+        "created_at": "2023-01-20T14:45:00Z"
+      }
+    ]
+  },
+  "meta": {
+    "request_id": "a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n8",
+    "timestamp": "2023-01-25T10:00:00Z"
+  }
+}
