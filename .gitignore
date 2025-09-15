@@ -1,18 +1,29 @@
-# Compiled and build artifacts
+#Database and sensitive files
+db_connect_rd0i0ggt.php
+
+#Compiled and build artifacts
 *.pyc
+__pycache__/
+*.o
+*.obj
 dist/
+build/
 
-# Dependencies
-vendor/
+#Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
+#Environment
 .env
 .env.local
+.env.*
 
-# Editors
+#Editors
 .vscode/
+.idea/
