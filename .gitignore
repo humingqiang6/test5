@@ -1,15 +1,27 @@
 # Compiled and build artifacts
 *.pyc
-__pycache__/
-dist/
-build/
+*.dart.dart_tool/
+greeting_widget_plfnjnidob.dart.js
+greeting_widget_plfnjnidob.dart.js.map
 
 # Dependencies
-node_modules/
+.dart_tool/
+build/
+pubspec.lock
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
