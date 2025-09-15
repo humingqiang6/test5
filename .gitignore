@@ -1,6 +1,15 @@
 # Compiled and build artifacts
-*.class
-*.scala
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
