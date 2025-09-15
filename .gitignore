@@ -1,37 +1,20 @@
-# Protobuf generated files
-*.pb.go
-*.pb.h
-*.pb.cc
-*.pb.java
-*.pb.js
-*.pb.ts
-
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 dist/
 build/
-target/
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -41,5 +24,3 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
