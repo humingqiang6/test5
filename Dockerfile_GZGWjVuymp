@@ -1,0 +1,56 @@
+# Multi-stage Dockerfile for a Go application
+
+# --- Build Stage ---
+# Start from the official Golang image for building.
+# 'builder' is a named stage that we will reference later.
+FROM golang:1.22.0-alpine AS builder
+
+# Install git, which is required by Go modules to fetch dependencies.
+RUN apk add --no-cache git
+
+# Set the working directory inside the container for the build process.
+WORKDIR /app
+
+# Copy the Go module files first. This allows Docker to cache these layers.
+# If go.mod or go.sum don't change, these layers will be re-used.
+COPY go.mod go.sum ./
+
+# Download dependencies. The -d flag tells go to download the dependencies
+# but not install them, which is sufficient for the build cache.
+RUN go mod download
+
+# Copy the rest of the source code into the container's working directory.
+COPY . .
+
+# Build the Go application.
+# -ldflags '-s -w' strips debug symbols to make the binary smaller.
+# CGO_ENABLED=0 creates a static binary, making it more portable for the final stage.
+# The output binary is named 'myapp'.
+RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -ldflags '-s -w' -o myapp .
+
+# --- Final Stage ---
+# Start from a minimal image for the final, runnable container.
+FROM alpine:latest
+
+# Add the 'ca-certificates' package so the Go application can make HTTPS requests if needed.
+RUN apk --no-cache add ca-certificates
+
+# Create a non-root user for better security.
+RUN adduser -D -s /bin/sh appuser
+
+# Set the working directory in the final stage.
+WORKDIR /app
+
+# Copy the pre-built binary file from the 'builder' stage.
+# --from=builder specifies the source stage.
+# --chown=appuser:appuser changes the ownership of the file to our new user.
+COPY --from=builder --chown=appuser:appuser /app/myapp .
+
+# Expose port 8080 to the outside world, as our application listens on this port.
+EXPOSE 8080
+
+# Switch to the non-root user.
+USER appuser
+
+# Command to run the executable when the container starts.
+ENTRYPOINT ["./myapp"]
