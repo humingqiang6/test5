@@ -1,23 +1,19 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Temp files and scripts
+*.sh
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Backup directories
+backups/
 
-# Logs and temp files
-*.log
+# Common ignore patterns
 *.tmp
+*.log
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
+.env.*
 
-# Editors
+# IDE/Editor directories
 .vscode/
-.idea/
