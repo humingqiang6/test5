@@ -1,2 +1,12 @@
-#Kubernetes
-*.yaml
+#Compiled and build artifacts
+*.php~*
+*.php.swp
+*.php.swo
+
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
+.vscode/
