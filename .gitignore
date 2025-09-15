@@ -1,17 +1,28 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
+*.solc
+*.evm
+*.abi
+*.bin
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+julia-*/
+zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
