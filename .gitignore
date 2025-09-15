@@ -1,21 +1,25 @@
-# Compiled and build artifacts
-*.cs
-RandomController_oDbi6QBygu.cs
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Dependencies
-obj/
-bin/
+#Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs and temp files
+#Environment
+.env
+.env.local
+
+#Editors
+.vscode/
+.idea/
+
+#System/Temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+.DS_Store
+Thumbs.db
