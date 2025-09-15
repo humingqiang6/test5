@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "data": {
+    "user_id": 12345,
+    "username": "john_doe",
+    "email": "john.doe@example.com",
+    "profile": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "age": 32,
+      "location": "New York, USA"
+    },
+    "posts": [
+      {
+        "id": 1,
+        "title": "My first post",
+        "content": "Hello world! This is my first post.",
+        "created_at": "2023-01-15T10:30:00Z"
+      },
+      {
+        "id": 2,
+        "title": "Another post",
+        "content": "Here's another interesting post.",
+        "created_at": "2023-02-20T14:45:00Z"
+      }
+    ]
+  },
+  "meta": {
+    "timestamp": "2023-03-01T09:30:00Z",
+    "version": "1.0"
+  }
+}
