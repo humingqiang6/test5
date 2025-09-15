@@ -1,23 +1,33 @@
-# Images
-*.png
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
-# R files
-*.R
+#Dependencies
+.venv/
+venv/
+node_modules/
 
-# Environment
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+
+#Environment
 .env
 .env.local
 .env.*
 
-# IDEs
+#Editors
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+#Generated macro files
+*.bas
+*.xlsx
 
-# Logs and temp files
+#Original rules preserved
 *.log
-*.tmp
-*.swp
