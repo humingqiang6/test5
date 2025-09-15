@@ -1,18 +1,15 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+*.RData
+*.Rhistory
+*.Rproj.user/
+.RData
+.Rhistory
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+renv/library/
+packrat/lib/
+packrat/src/
+packrat/bundles/
 
 # Environment
 .env
@@ -20,5 +17,15 @@ node_modules/
 .env.*
 
 # Editors
+.Rproj.user/
+.vim/
 .vscode/
-.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
