@@ -1,24 +1,26 @@
-# GitHub Actions
-.github/workflows/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
-# Environment files
-.env.local
-
-# IDE files
-.vscode/
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Environment
+.env
+.env.local
+.env.*
 
-# Dependencies
-node_modules/
-.venv/
-venv/
+# Editors
+.vscode/
+.idea/
