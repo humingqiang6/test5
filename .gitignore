@@ -1,10 +1,13 @@
-# Build artifacts
-*.json
+#Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 
-# Environment
-.env
+#Dependencies
+node_modules/
+
+#Environment
 .env.local
-.env.*
 
-# IDE/Editor
+#Editors
 .vscode/
