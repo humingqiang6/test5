@@ -1,13 +1,19 @@
 # Compiled and build artifacts
 *.pyc
-*.dart.dart_tool/
-greeting_widget_plfnjnidob.dart.js
-greeting_widget_plfnjnidob.dart.js.map
+*.o
+*.obj
+dist/
+build/
 
 # Dependencies
-.dart_tool/
-build/
-pubspec.lock
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -16,12 +22,7 @@ pubspec.lock
 
 # Editors
 .vscode/
+.idea/
 
-# Logs and temp files
+# Original rules preserved
 *.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
