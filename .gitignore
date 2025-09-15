@@ -1,38 +1,24 @@
-# Swift project
-*.swiftmodule
-*.swiftdoc
-*.swiftsourceinfo
-
-# Xcode
-*.xcodeproj/xcuserdata/
-*.xcodeproj/project.xcworkspace/xcuserdata/
-*.xcworkspace/xcshareddata/
-*.xcuserdata/
-.project
-.settings/
-
-# Build artifacts
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 build/
-DerivedData/
 
-# Dependency directories
-Pods/
-Carthage/Build/
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
