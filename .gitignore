@@ -1,14 +1,13 @@
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
 *.pyc
 __pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
 dist/
 build/
 target/
@@ -33,15 +32,7 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.iml
 
-# System
+# System/Environment files
 .DS_Store
 Thumbs.db
-
-# Cache
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
