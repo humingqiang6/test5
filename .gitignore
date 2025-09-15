@@ -1,6 +1,10 @@
 # Compiled and build artifacts
-*.pdf
-Rplots.pdf
+*.pyc
+pycache/
+dist/
 
-# Dependencies
-r_plots/
+# Environment
+.env.local
+
+# Editors
+.vscode/
