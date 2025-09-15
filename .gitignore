@@ -1,16 +1,19 @@
-# Backup files
-*backup*
-
-# System files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.css
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Original rules preserved
+*.log
