@@ -1,22 +1,50 @@
-# Docker
-*.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.pyc
+__pycache__/
+dist/
+build/
+target/
+.gradle/
 
-# IDEs
-.vscode/
+# Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Compiled and build artifacts
-pycache/
-dist/
-build/
+# Environment
+.env
+.env.local
+.env.*
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Coverage and cache
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
