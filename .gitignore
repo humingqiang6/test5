@@ -1,10 +1,22 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# R project artifacts
+*.RData
+*.RHistory
+*.Rproj.user/
+*.Rcheck/
+r_plots/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
+.env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
