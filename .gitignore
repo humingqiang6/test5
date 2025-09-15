@@ -1,27 +1,22 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Elixir build artifacts
+*.beam
+_erl_crash.dump
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+deps/
+_build/
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System/Environment files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
