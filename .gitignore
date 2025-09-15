@@ -1,6 +1,5 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
+*.class
 *.o
 *.obj
 dist/
