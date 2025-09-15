@@ -1,15 +1,27 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.run.xml
 
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
+# LaTeX specific
+*.bbl
+*.blg
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.thm
+*.toc
+*.idx
+*.ilg
+*.ind
+*.loe
 
 # Editors
 .vscode/
