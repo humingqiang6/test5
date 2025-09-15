@@ -1,46 +1,30 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
+# Haskell project ignores
+*.hi
 *.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
+*.dyn_hi
+*.dyn_o
 dist/
-build/
-target/
+dist-newstyle/
+cabal-dev/
+*.prof
+*.hp
+*.eventlog
+.hsenv
+.stack-work/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
+# Temporary and cache files
 *.swp
 *.swo
+*~
+.*.swp
+.*.swo
+.*~
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.iml
-
-# System files
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
-
-# Coverage and cache
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
