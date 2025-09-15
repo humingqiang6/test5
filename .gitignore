@@ -1,3 +1,7 @@
+# Julia-specific artifacts and build files
+julia-*/  
+*.tar.gz
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -24,3 +28,7 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
