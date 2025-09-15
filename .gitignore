@@ -1,13 +1,27 @@
-# Compiled and build artifacts
-*.pyc
+#Deployment and build artifacts
+*.yaml
+
+#Compiled and build artifacts
 dist/
+build/
 
-# Dependencies
-vendor/
+#Dependencies
+node_modules/
 
-# Environment
+#Environment
 .env
 .env.local
+.env.*
 
-# Editors
+#Editors
 .vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
