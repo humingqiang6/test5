@@ -1,7 +1,6 @@
 # Compiled and build artifacts
-*.ex
-*.o
-*.obj
+*.pyc
+__pycache__/
 dist/
 build/
 
@@ -23,3 +22,7 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
