@@ -1,46 +1,28 @@
-# Executables and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.o
-*.obj
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
+# Compiled and build artifacts
+*.pyc
+pycache/
 dist/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
 
-# Environment files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Environment
 .env
 .env.local
 .env.*
 
-# IDE and editor files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Logs and temp files
 *.log
 *.tmp
-coverage/
-htmlcov/
-.coverage
+*.swp
 
-# Original rules preserved
-5CtV8DMeWP.ex
+# System files
+.DS_Store
+Thumbs.db
