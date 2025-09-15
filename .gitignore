@@ -5,7 +5,6 @@ dist/
 build/
 
 # Dependencies
-vendor/
 node_modules/
 .venv/
 venv/
@@ -13,19 +12,6 @@ venv/
 # Environment
 .env
 .env.local
-.env.*
 
-# Editors and tools
+# Editors
 .vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-mysql_connection_kt7n2p9x.php
