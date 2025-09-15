@@ -1,0 +1,16 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart Apache service
+      ansible.builtin.service:
+        name: apache2
+        state: restarted
+      ignore_errors: yes
+      
+    - name: Alternative - Restart HTTPD service
+      ansible.builtin.service:
+        name: httpd
+        state: restarted
+      ignore_errors: yes
