@@ -1,5 +1,13 @@
 # Compiled and build artifacts
-*.html
+*.pyc
+__pycache__/
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -9,20 +17,11 @@
 # Environment
 .env
 .env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# System/Environment files
+.DS_Store
+Thumbs.db
