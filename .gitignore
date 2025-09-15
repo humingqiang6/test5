@@ -1,12 +1,10 @@
 # Compiled and build artifacts
 *.pyc
-__pycache__/
 dist/
 build/
 
 # Dependencies
 vendor/
-node_modules/
 
 # Logs and temp files
 *.log
@@ -16,12 +14,7 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
