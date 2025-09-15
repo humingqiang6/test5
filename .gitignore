@@ -1,8 +1,18 @@
 # Compiled and build artifacts
-*.mex*
-*.asv
-*.mat
-*.txt
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -11,3 +21,4 @@
 
 # Editors
 .vscode/
+.idea/
