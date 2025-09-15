@@ -1,17 +1,9 @@
 # Compiled and build artifacts
 *.pyc
+pycache/
 dist/
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
 # Environment
-.env
 .env.local
 
 # Editors
