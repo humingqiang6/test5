@@ -1,30 +1,29 @@
-# Haskell project ignores
-*.hi
+# Ansible Playbooks
+*.yml
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
-*.dyn_hi
-*.dyn_o
+*.obj
 dist/
-dist-newstyle/
-cabal-dev/
-*.prof
-*.hp
-*.eventlog
-.hsenv
-.stack-work/
+build/
 
-# Temporary and cache files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
-*.swo
-*~
-.*.swp
-.*.swo
-.*~
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
