@@ -1,0 +1,40 @@
+# Makefile for C++ project
+
+# Compiler and flags
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -g
+TARGET_DIR = bin
+SRC_DIR = src
+
+# Default target
+all: build
+
+# Build target - compiles the main application
+build: $(TARGET_DIR)/main
+
+# Test target - compiles and runs tests
+test: $(TARGET_DIR)/test
+	@echo "Running tests..."
+	./$(TARGET_DIR)/test
+
+# Create directories if they don't exist
+$(TARGET_DIR):
+	mkdir -p $(TARGET_DIR)
+
+# Compile main application
+$(TARGET_DIR)/main: $(SRC_DIR)/main.cpp | $(TARGET_DIR)
+	$(CXX) $(CXXFLAGS) $< -o $@
+	@echo "Build completed: $@"
+
+# Compile test application
+$(TARGET_DIR)/test: $(SRC_DIR)/test.cpp | $(TARGET_DIR)
+	$(CXX) $(CXXFLAGS) $< -o $@
+	@echo "Test build completed: $@"
+
+# Clean target - removes compiled files
+clean:
+	rm -rf $(TARGET_DIR)
+	@echo "Clean completed"
+
+# Phony targets
+.PHONY: all build test clean
