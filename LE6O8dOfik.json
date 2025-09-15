@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "data": {
+    "users": [
+      {
+        "id": 1,
+        "name": "张三",
+        "email": "zhangsan@example.com",
+        "age": 28,
+        "isActive": true,
+        "profile": {
+          "avatar": "https://example.com/avatars/zhangsan.jpg",
+          "bio": "热爱编程和开源技术"
+        },
+        "tags": ["developer", "python", "javascript"]
+      },
+      {
+        "id": 2,
+        "name": "李四",
+        "email": "lisi@example.com",
+        "age": 32,
+        "isActive": false,
+        "profile": {
+          "avatar": "https://example.com/avatars/lisi.jpg",
+          "bio": "专注于UI/UX设计"
+        },
+        "tags": ["designer", "ui/ux", "css"]
+      },
+      {
+        "id": 3,
+        "name": "王五",
+        "email": "wangwu@example.com",
+        "age": 25,
+        "isActive": true,
+        "profile": {
+          "avatar": "https://example.com/avatars/wangwu.jpg",
+          "bio": "数据科学爱好者"
+        },
+        "tags": ["data scientist", "python", "machine learning"]
+      }
+    ],
+    "pagination": {
+      "currentPage": 1,
+      "totalPages": 5,
+      "totalUsers": 25,
+      "perPage": 5
+    }
+  },
+  "message": "成功获取用户列表"
+}
