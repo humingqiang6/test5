@@ -1,16 +1,11 @@
-# Compiled and build artifacts
-*.asm
+# Build artifacts
+dist/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
+# Environment files
 .env.local
-.env.*
 
-# Editors
+# IDE/Editor files
 .vscode/
-.idea/
+
+# Preserve original rule
+*.log
