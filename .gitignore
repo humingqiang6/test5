@@ -1,29 +1,37 @@
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
+*.php~
+*.phar
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.out
 
-# Dependencies
-.gradle/
-build/
-dist/
+# Dependencies and package directories
+vendor/
+composer.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# IDE and editor files
+.vscode/
 .idea/
-*.iml
-*.iws
-out/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
 .DS_Store
 Thumbs.db
+desktop.ini
