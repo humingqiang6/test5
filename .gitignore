@@ -1,10 +1,20 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# Prolog and general project artifacts
+*.pl~
 
-#Environment
-.env.local
+# Dependencies and environment
+.plenv
+prolog_code/.plenv
 
-#Editors
+# IDE and editor files
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log and temp files
+*.log
+*.tmp
