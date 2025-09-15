@@ -1,26 +1,23 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+*.mex*
+*.asv
+*.mat
+*.fig
+*.m~
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment and logs
 .env
 .env.local
 .env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Temp and system files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
