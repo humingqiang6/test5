@@ -1,21 +1,15 @@
-#Dependencies
-node_modules/
-
-#Environment
-.env
-.env.local
-.env.*
-
-#Compiled and build artifacts
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 dist/
 build/
 
-#Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+node_modules/
 
-#Editor/IDE files
+# Environment
+.env
+.env.local
+
+# Editors
 .vscode/
-.idea/
-*.swo
