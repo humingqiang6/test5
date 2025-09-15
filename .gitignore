@@ -1,14 +1,15 @@
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
 
 # Dependencies
-.gradle/
-build/
-dist/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -21,9 +22,8 @@ dist/
 .env.*
 
 # Editors
+.vscode/
 .idea/
-*.iml
-*.iws
-out/
-.DS_Store
-Thumbs.db
+
+# Original rules preserved
+*.log
