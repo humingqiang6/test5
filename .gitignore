@@ -1,31 +1,51 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
-
-# Dependencies
-vendor/
+#Dependencies
 node_modules/
-.venv/
-venv/
 
-# Environment
+#Environment
 .env
 .env.local
 .env.*
 
-# Editors and tools
+#IDE/Editor
 .vscode/
-.idea/
-*.swp
-*.swo
 
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
+*.swp
+
+#System
 .DS_Store
 Thumbs.db
 
-# Original rules preserved
-mysql_connection_kt7n2p9x.php
+#Compiled and build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.dll
+*.exe
+*.so
+*.a
+
+#Python specific
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage/
+
+#Node.js specific
+*.min.js
+*.bundle.js
+
+#Gradle/Maven
+.gradle/
+target/
+
+#Julia/Other langs
+julia-*/
+zig/
