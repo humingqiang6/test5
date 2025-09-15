@@ -1,23 +1,11 @@
-# Compiled and build artifacts
-*.mex*
-*.asv
-*.mat
-*.fig
-*.m~
+#Temp files
+tmp/
 
-# Environment and logs
+#Logs and temp files
+*.tmp
+*.swp
+
+#Environment
 .env
 .env.local
 .env.*
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Temp and system files
-*.tmp
-*.log
-.DS_Store
-Thumbs.db
