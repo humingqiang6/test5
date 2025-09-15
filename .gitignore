@@ -1,17 +1,13 @@
+# Environment and local config
+.env
+.env.local
+*.env.*
+
 # Compiled and build artifacts
 *.pyc
-pycache/
+__pycache__/
 dist/
 build/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Environment
-.env
-.env.local
-
-# Editors
+# Editors and IDEs
 .vscode/

@@ -1,0 +1,28 @@
+# Конфигурация приложения
+
+[server]
+host = "0.0.0.0"
+port = 8080
+debug = false
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+user = "admin"
+password = "secret_password"
+ssl_mode = "require"
+
+[logging]
+level = "INFO"
+file = "/var/log/myapp/app.log"
+max_size = "100MB"
+max_backups = 3
+max_age = 28
+
+[features]
+enable_cache = true
+cache_ttl = 300
+rate_limiting = true
+rate_limit_max_req = 1000
+rate_limit_window = 3600
