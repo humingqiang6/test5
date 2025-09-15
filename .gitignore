@@ -1,29 +1,20 @@
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
 *.pyc
 __pycache__/
+*.o
+*.obj
 dist/
 build/
-target/
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.gradle/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -33,15 +24,7 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.iml
 
-# System
-.DS_Store
-Thumbs.db
-
-# Cache
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+# Backup and script files
+*backup*/
+*.sh
