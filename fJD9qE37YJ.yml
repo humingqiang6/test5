@@ -1,0 +1,32 @@
+# This is a basic GitLab CI configuration file
+# It defines a pipeline with one job that runs tests
+
+stages:
+  - test
+
+# Change pip's cache directory to be inside the project directory since we can
+# only cache local items.
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+# Cache downloaded Python packages
+cache:
+  paths:
+    - .cache/pip
+    - venv/
+
+before_script:
+  - python --version  # For debugging
+  - pip install virtualenv
+  - virtualenv venv
+  - source venv/bin/activate
+  - pip install -r requirements.txt
+
+test_job:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - python -m pytest tests/ -v
+  artifacts:
+    reports:
+      junit: report.xml
