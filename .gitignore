@@ -1,24 +1,31 @@
 # Compiled and build artifacts
-*.aux
-*.log
-*.toc
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
 *.out
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.pyc
+__pycache__/
+dist/
+build/
+target/
+.gradle/
 
-# LaTeX specific
-*.bbl
-*.blg
-*.idx
-*.ilg
-*.ind
-*.lof
-*.lot
-*.nav
-*.snm
-*.vrb
+# Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
@@ -28,9 +35,15 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.iml
 
-# Logs and temp files
-*.log
-*.tmp
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
