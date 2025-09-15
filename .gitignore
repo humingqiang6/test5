@@ -1,29 +1,44 @@
-#Model files
-*.h5
+# Swift-specific ignores
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
 
-#Compiled and build artifacts
-*.pyc
-__pycache__/
+# Xcode-specific ignores
+*.xcworkspace
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/
+*.xcassets
+*.plist
+*.mobileprovision
+
+# Compiled and build artifacts
 *.o
 *.obj
-dist/
-build/
+*.dll
+*.exe
+*.so
+*.a
+*.out
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+# Dependencies
+.build/
+.swiftdeps/
+ Packages/
+.swift-version
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-#Environment
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
