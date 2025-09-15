@@ -1,13 +1,5 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
+# HTML files
+*.html
 
 # Logs and temp files
 *.log
@@ -17,7 +9,7 @@ venv/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
