@@ -1,8 +1,17 @@
+# Docker artifacts
+Dockerfile_*
+
+# Environment
+.env
+.env.local
+.env.*
+
+# IDE/Editor
+.vscode/
+
 # Compiled and build artifacts
 *.pyc
-pycache/
-*.o
-*.obj
+__pycache__/
 dist/
 build/
 
@@ -16,11 +25,6 @@ node_modules/
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# System
+.DS_Store
+Thumbs.db
