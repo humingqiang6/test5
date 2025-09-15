@@ -1,24 +1,34 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+#CI/CD
+.gitlab-ci.yml
+gitlab_ci_config.yml
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+#Environment
 .env
 .env.local
 .env.*
 
-# Editors
+#IDE
 .vscode/
 .idea/
+
+#System
+.DS_Store
+Thumbs.db
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+#Dependencies
+.venv/
+venv/
+node_modules/
