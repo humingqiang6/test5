@@ -1,21 +1,31 @@
 # Compiled and build artifacts
-*.o
-*.obj
+*.pyc
+__pycache__/
 dist/
 build/
 
 # Dependencies
+vendor/
 node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+.venv/
+venv/
 
 # Environment
 .env
 .env.local
+.env.*
 
-# Editors
+# Editors and tools
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
+mysql_connection_kt7n2p9x.php
