@@ -1,33 +1,29 @@
-# Terraform
-*.tfstate
-*.tfstate.backup
-*.tfvars
-*.tfvars.json
-.terraform/
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.playground/
+*.swiftpm/
+.build/
+.swiftlint.yml
 
-# Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+# Swift Package Manager
+Packages/
+.swift-package/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Derived data
+DerivedData/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Various settings
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.moved-aside
+*.perspectivev3
+**/*~.nib
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Other
+*.dSYM.zip
+*.dSYM
