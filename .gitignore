@@ -1,11 +1,10 @@
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+pycache/
 *.o
 *.obj
 dist/
 build/
-obj/
 
 # Dependencies
 .venv/
@@ -20,7 +19,7 @@ node_modules/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
