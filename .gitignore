@@ -5,21 +5,27 @@ dist/
 build/
 
 # Dependencies
+.venv/
+venv/
 node_modules/
-
-# Environment
-.env
-.env.local
-
-# Editors
-.vscode/
-.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# System files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System/Environment files
 .DS_Store
 Thumbs.db
+
+# Original rules preserved
+*.log
