@@ -1,48 +1,27 @@
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 *.class
 *.jar
 *.war
 *.ear
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.pyc
-*.pyo
-*.pyd
-dist/
 build/
+dist/
 target/
-.gradle/
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+.gradle/
+.m2/
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Logs and temp files
-*.log
-*.tmp
+# IDE/Editor
+.idea/
+.vscode/
 *.swp
 *.swo
 
-# Editors and IDEs
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-
-# System files
-.DS_Store
-Thumbs.db
-desktop.ini
+# Logs and temp files
+*.log
+*.tmp
