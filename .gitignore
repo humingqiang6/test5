@@ -1,37 +1,25 @@
-# Proto files
-*.proto
-
-# Compiled and build artifacts
-*.pb
-*.pb.go
-*.pb.cc
-*.pb.h
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
 build/
 
-# Dependencies
-node_modules/
-venv/
+#Dependencies
 .venv/
-__pycache__/
-*.pyc
-.mypy_cache/
-.pytest_cache/
-dist/
-target/
-.gradle/
+venv/
+node_modules/
 
-# Logs and temp files
+#Environment
+.env
+.env.local
+
+#Editors
+.vscode/
+.idea/
+
+#System/Temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
 .DS_Store
 Thumbs.db
