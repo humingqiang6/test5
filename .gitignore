@@ -1,15 +1,27 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.cmi
+*.cmx
+*.o
+*.obj
 dist/
 build/
 
 # Dependencies
-node_modules/
+.julia/
+zig/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
