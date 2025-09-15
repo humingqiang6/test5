@@ -1,23 +1,26 @@
-# Compiled and build artifacts
-*.bas
-dist/
-build/
+# Ansible
+*.yml.retry
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# IDE/Editor files
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
