@@ -1,7 +1,6 @@
 # Compiled and build artifacts
-*.ex
-*.o
-*.obj
+*.pyc
+__pycache__/
 dist/
 build/
 
@@ -18,7 +17,7 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
