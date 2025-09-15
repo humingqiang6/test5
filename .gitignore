@@ -1,25 +1,22 @@
 # Compiled and build artifacts
+*.pyc
+*.jl.cov
+*.jl.mem
 *.o
 *.obj
-*.exe
-*.dll
 *.so
-*.a
+*.dll
+*.exe
 *.out
-*.class
-*.pyc
-__pycache__/
 dist/
 build/
-target/
-.gradle/
 
 # Dependencies
-node_modules/
-venv/
 .venv/
+venv/
 julia-*/
-zig/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -32,7 +29,7 @@ zig/
 .env.local
 .env.*
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
 *.code-workspace
@@ -40,11 +37,4 @@ zig/
 # System files
 .DS_Store
 Thumbs.db
-*.tmp
-
-# Coverage and cache
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
+desktop.ini
