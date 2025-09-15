@@ -11,12 +11,14 @@ __pycache__/
 dist/
 build/
 target/
+.gradle/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -29,10 +31,14 @@ venv/
 .env.local
 .env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.iml
 
-# System/Environment files
+# System files
 .DS_Store
 Thumbs.db
+
+# Original rules preserved
+*.log
