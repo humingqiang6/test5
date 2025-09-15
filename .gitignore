@@ -1,5 +1,5 @@
 # Compiled and build artifacts
-*.hcl
+*.css
 
 # Logs and temp files
 *.log
