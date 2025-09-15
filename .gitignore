@@ -1,22 +1,18 @@
 # Compiled and build artifacts
-*.class
 *.pyc
 __pycache__/
 dist/
 build/
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.gradle/
-target/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -26,5 +22,3 @@ target/
 # Editors
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
