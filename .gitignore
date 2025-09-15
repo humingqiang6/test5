@@ -8,15 +8,18 @@ __pycache__/
 *.dll
 *.so
 *.a
+*.out
 dist/
 build/
 target/
+.gradle/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-.gradle/
+julia-*/
+zig/
 
 # Logs and temp files
 *.log
@@ -32,8 +35,9 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.iml
 
-# System/Environment files
+# System
 .DS_Store
 Thumbs.db
 
