@@ -5,6 +5,8 @@ dist/
 build/
 
 #Dependencies
+.venv/
+venv/
 node_modules/
 
 #Environment
@@ -13,3 +15,14 @@ node_modules/
 
 #Editors
 .vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
