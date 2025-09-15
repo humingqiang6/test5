@@ -1,29 +1,26 @@
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.playground/
-*.swiftpm/
-.build/
-.swiftlint.yml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
-# Swift Package Manager
-Packages/
-.swift-package/
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Derived data
-DerivedData/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Various settings
-*.pbxuser
-*.mode1v3
-*.mode2v3
-*.moved-aside
-*.perspectivev3
-**/*~.nib
-*.xcuserstate
-*.xccheckout
-*.xcscmblueprint
+# Environment
+.env
+.env.local
+*.env.*
 
-# Other
-*.dSYM.zip
-*.dSYM
+# Editors
+.vscode/
+.idea/
