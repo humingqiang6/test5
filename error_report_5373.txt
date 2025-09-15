@@ -1,0 +1,2 @@
+日志文件 '/workspace/sample.log' 中的错误统计:
+ERROR: 3 次
