@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <name>Иван Иванов</name>
+    <age>20</age>
+    <university>Московский государственный университет</university>
+    <faculty>Факультет вычислительной математики и кибернетики</faculty>
+    <department>Кафедра математических методов анализа экономики</department>
+    <course>3</course>
+    <group>315</group>
+    <student_id>123456</student_id>
+</student>
