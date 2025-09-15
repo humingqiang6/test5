@@ -1,31 +1,41 @@
 # Compiled and build artifacts
-*.RData
-*.Rhistory
-*.Rproj.user/
-.RData
-.Rhistory
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+dist/
+build/
 
 # Dependencies
-renv/library/
-packrat/lib/
-packrat/src/
-packrat/bundles/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.Rproj.user/
-.vim/
-.vscode/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# OS generated files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System/Environment files
 .DS_Store
 Thumbs.db
+
+# Original rules preserved
+*.log
