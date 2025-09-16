@@ -1,26 +1,66 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
+# Build artifacts and temporary files
 dist/
 build/
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.exe
+*.out
 
-# Dependencies
+# Python-specific ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+
+# Node.js / npm
+node_modules/
+
+# Virtual environments
 .venv/
 venv/
-node_modules/
+env/
+
+# Java / Gradle
+target/
+.gradle/
+
+# Julia
+julia-*/
+
+# Zig
+zig/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment variables
 .env
 .env.local
 .env.*
+!.env.example
 
-# Editors
+# IDEs and editors
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Jenkins
+Jenkinsfile_*
