@@ -1,14 +1,15 @@
 # Compiled and build artifacts
-*.css
+*.o
+*.obj
+*.pyc
+__pycache__/
+dist/
+build/
 
 # Dependencies
-node_modules/
 venv/
 .venv/
-julia-*/
-zig/
-target/
-.gradle/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -24,7 +25,5 @@ target/
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
 .DS_Store
 Thumbs.db
