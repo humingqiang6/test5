@@ -1,19 +1,10 @@
-# Compiled and build artifacts
-*.pb
-*.proto
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-julia-*/
-zig/
+# Temp files and scripts
+*$(shuf*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -22,8 +13,3 @@ zig/
 
 # Editors
 .vscode/
-.idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db
