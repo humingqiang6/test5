@@ -1,7 +1,6 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
+*
+/dist/
 build/
 
 # Dependencies
@@ -23,6 +22,23 @@ node_modules/
 .vscode/
 .idea/
 
-# System/Environment files
+# System files
 .DS_Store
 Thumbs.db
+
+# Python-specific ignores
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.pyo
+.pyd
+
+# Fortran-specific ignores
+*.mod
+*.o
+*.a
+*.so
+
+# Original rules preserved
+*.log
