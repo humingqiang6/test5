@@ -1,14 +1,10 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.jsx
 dist/
 build/
 
 # Dependencies
-go.mod
-go.sum
+node_modules/
 
 # Logs and temp files
 *.log
