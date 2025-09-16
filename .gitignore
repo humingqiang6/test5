@@ -1,12 +1,11 @@
 # Compiled and build artifacts
-*.dart_tool/
-.dart_tool/
-build/
+*.pyc
+__pycache__/
 dist/
+build/
 
 # Dependencies
-.dart_tool/
-pubspec.lock
+node_modules/
 
 # Logs and temp files
 *.log
@@ -21,8 +20,10 @@ pubspec.lock
 # Editors
 .vscode/
 .idea/
-*.code-workspace
 
 # System/Environment files
 .DS_Store
 Thumbs.db
+
+# Original rules preserved
+*.log
