@@ -1,13 +1,33 @@
-#Compiled and build artifacts
+# PowerShell scripts
+*.ps1
+
+# Python
 *.pyc
-pycache/
+__pycache__/
+*.pyo
+*.pyd
+*.pyc
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
 dist/
+build/
 
-#Dependencies
-node_modules/
-
-#Environment
-.env.local
-
-#Editors
+# Editors
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
