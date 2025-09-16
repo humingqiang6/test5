@@ -1,13 +1,1 @@
-# Compiled and build artifacts
-*.mex*
-*.asv
-*.mat
-*.txt
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
+(empty)
