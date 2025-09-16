@@ -1,20 +1,47 @@
-# Temp files and logs
-*.tmp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+dist/
+build/
+target/
+.gradle/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
 *.log
+*.tmp
 *.swp
 *.swo
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# IDE and editor files
+# Editors and IDEs
 .vscode/
 .idea/
+*.code-workspace
+
+# System files
 .DS_Store
 Thumbs.db
 
-# Generated restart files (based on pattern)
-restart_service_*.yml
-service_restart_*.yml
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
