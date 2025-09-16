@@ -1,49 +1,26 @@
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
-*.pyc
-__pycache__/
-dist/
-build/
-target/
-.gradle/
+# GitHub Actions
+.github/workflows/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-julia-*/
-zig/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment variables
 .env
 .env.local
 .env.*
 
-# Editors
+# IDEs and editors
 .vscode/
-.idea/
-*.iml
 
-# System/Environment files
-.DS_Store
-Thumbs.db
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
