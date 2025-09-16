@@ -1,37 +1,28 @@
 # Compiled and build artifacts
-*.php~
-*.phar
-*.so
-*.dll
-*.exe
 *.o
 *.obj
-*.a
-*.lib
-*.out
+dist/
+build/
 
-# Dependencies and package directories
-vendor/
-composer.lock
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
 
-# IDE and editor files
+# Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
 
-# OS generated files
+# System/Environment files
 .DS_Store
 Thumbs.db
-desktop.ini
