@@ -1,26 +1,27 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
+# R project artifacts
+*.pdf
+*.png
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# General temp files
 *.tmp
-*.swp
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# IDE/Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependency directories
+venv/
+__pycache__/
+.Rproj.user/
+.packrat/
+.renv/
+renv/
+packrat/
