@@ -1,26 +1,31 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
+#MATLAB and build artifacts
+*.m~
+*.asv
+*.fig
+*.mat
+*.mex*
+*.mexw64
+*.mexw32
+*.mexglx
+*.mexa64
+*.mexmaci64
+*.mexmaci
+*.mexhpi
+*.mexsgl
+*.mexvsg
+*.mexnvcc
+*.mexcuda
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
+#Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+#Editors
 .vscode/
 .idea/
