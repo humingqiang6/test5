@@ -1,18 +1,24 @@
 # Compiled and build artifacts
-*.php~
-*.phar
-*.so
-*.dll
-*.exe
 *.o
 *.obj
+*.exe
+*.dll
+*.so
 *.a
-*.lib
 *.out
+dist/
+build/
+zig-out/
 
-# Dependencies and package directories
-vendor/
-composer.lock
+# Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -20,18 +26,17 @@ composer.lock
 *.swp
 *.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
 
-# IDE and editor files
+# Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
+*.code-workspace
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 desktop.ini
