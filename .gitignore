@@ -1,15 +1,6 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+*.pp
+puppet_manifests/
 
 # Logs and temp files
 *.log
