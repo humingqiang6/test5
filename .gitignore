@@ -1,21 +1,38 @@
 # Compiled and build artifacts
-*.ex
-*.pyc
-pycache/
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
 *.o
 *.obj
-dist/
-build/
+*.a
+
+# Kotlin/Java specific
+*.kt~
+*.kts~
+jvmTarget/
+target/
+.gradle/
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -25,3 +42,8 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.iml
+
+# System
+.DS_Store
+Thumbs.db
