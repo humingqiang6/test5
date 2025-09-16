@@ -1,28 +1,5 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
+(random_filename.txt, random_readme_template.md, rklr0Ld6gy.md are source/config files — no build artifacts, dependencies, or temp files detected)
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+(No ignores needed)
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
+(Empty .gitignore)
