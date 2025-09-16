@@ -1,0 +1,26 @@
+# Application Configuration
+
+[server]
+host = "localhost"
+port = 8080
+debug = false
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp"
+user = "dbuser"
+password = "dbpassword"
+
+[logging]
+level = "info"
+file = "app.log"
+
+[features]
+enable_cache = true
+cache_ttl = 300
+max_connections = 100
+
+[security]
+secret_key = "supersecretkey"
+token_expiration = 3600
