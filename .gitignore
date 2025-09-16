@@ -1,10 +1,19 @@
-# Elixir build artifacts
-*.beam
-_erl_crash.dump
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
 
 # Dependencies
-deps/
-_build/
+.gradle/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
@@ -14,9 +23,8 @@ _build/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.iml
 
-# Logs and temp files
-*.log
-*.tmp
+# System files
+.DS_Store
+Thumbs.db
