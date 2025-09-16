@@ -1,20 +1,5 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+*.yml
 
 # Environment
 .env
@@ -23,7 +8,3 @@ node_modules/
 
 # Editors
 .vscode/
-.idea/
-
-# Original rules preserved
-*.log
