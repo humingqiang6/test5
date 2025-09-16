@@ -1,26 +1,24 @@
-# LaTeX project artifacts
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.idx
-*.ilg
-*.ind
-*.fdb_latexmk
-*.fls
-*.synctex.gz
-*.run.xml
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
-*.swp
-*.swo
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+*.swp
