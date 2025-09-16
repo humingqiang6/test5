@@ -1,15 +1,30 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Go project
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Dependencies
-node_modules/
+go.mod
+go.sum
+
+# Build artifacts
+dist/
+build/
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
