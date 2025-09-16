@@ -1,0 +1,28 @@
+# Application Configuration
+
+[app]
+name = "MyAwesomeApp"
+version = "1.0.0"
+debug = false
+
+[server]
+host = "0.0.0.0"
+port = 8080
+timeout = 30
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+user = "dbuser"
+password = "dbpassword"
+
+[logging]
+level = "INFO"
+file = "app.log"
+max_size = "10MB"
+
+[features]
+enable_auth = true
+enable_cache = true
+max_connections = 100
