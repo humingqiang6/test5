@@ -1,0 +1,54 @@
+# Makefile for C++ project
+
+# Compiler and flags
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -g
+LDLIBS = 
+
+# Directories
+SRCDIR = src
+TESTDIR = test
+BUILDDIR = build
+TARGET = $(BUILDDIR)/main
+TESTTARGET = $(BUILDDIR)/test_runner
+
+# Find all source files (excluding app_main.cpp which contains main function)
+SOURCES = $(filter-out $(SRCDIR)/app_main.cpp, $(wildcard $(SRCDIR)/*.cpp))
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+MAIN_OBJ = $(BUILDDIR)/app_main.o
+
+TEST_SOURCES = $(wildcard $(TESTDIR)/*.cpp)
+TEST_OBJECTS = $(TEST_SOURCES:$(TESTDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Default target
+all: build
+
+# Build target - creates the main executable
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS) $(MAIN_OBJ)
+	$(CXX) $(CXXFLAGS) -o $@ $^ $(LDLIBS)
+
+# Test target - builds and runs tests
+test: $(TESTTARGET)
+	./$(TESTTARGET)
+
+$(TESTTARGET): $(OBJECTS) $(TEST_OBJECTS)
+	$(CXX) $(CXXFLAGS) -o $@ $^ $(LDLIBS)
+
+# Compile source files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+# Compile test files
+$(BUILDDIR)/%.o: $(TESTDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+# Clean target - removes build artifacts
+clean:
+	rm -rf $(BUILDDIR)
+
+# Phony targets
+.PHONY: all build test clean

@@ -1,28 +1,96 @@
 # Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.war
+*.ear
 *.pyc
-pycache/
+__pycache__/
+*.pyo
+*.pyd
+*.pyz
+*.pyzw
+*.egg-info/
 dist/
 build/
+target/
+.gradle/
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+venv/
+.venv/
+env/
+.conda/
+.julia/
+julia-*/
+zig/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# System/Environment files
+*.swo
 .DS_Store
 Thumbs.db
+*.tmp.*
+*.temp
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+!.env.defaults
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.vimrc
+*.vscodeignore
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.nox/
+.tox/
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Miscellaneous
+*.bak
+*.backup
+*.old
+*.orig
+*~
+*.rej
+*.patch
+*.stackdump
+*.dmp
+*.dat
+*.pid
+*.seed
+*.trace
+*.cache
+*.lock
+*.log.*
+*.tmp.*
+*.temp.*
