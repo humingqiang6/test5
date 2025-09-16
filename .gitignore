@@ -1,13 +1,27 @@
 # Compiled and build artifacts
-*.o
-*.obj
-dist/
-build/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.run.xml
+*.bbl
+*.blg
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.toc
+*.pdf
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# LaTeX build directories
+latex.out/
+
+# Editors
+.vscode/
 
 # Logs and temp files
 *.log
@@ -18,7 +32,3 @@ node_modules/
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
