@@ -1,15 +1,10 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+*.beam
+*.erl~
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.rebar3/
+_build/
 
 # Logs and temp files
 *.log
