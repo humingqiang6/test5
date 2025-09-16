@@ -1,20 +1,25 @@
-# Compiled and build artifacts
-*.asm
+# Maven
+target/
+.gradle/
+*.jar
+*.war
+*.ear
+*.class
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# IDEs
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# System/Environment files
+# OS generated
 .DS_Store
 Thumbs.db
