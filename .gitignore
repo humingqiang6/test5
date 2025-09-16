@@ -1,22 +1,15 @@
-# Terraform
-*.tfstate
-*.tfstate.backup
-*.tfvars
-*.tfvars.json
-.terraform/
-
 # Compiled and build artifacts
-*.pyc
-pycache/
 *.o
 *.obj
+*.pyc
 dist/
 build/
+__pycache__/
 
 # Dependencies
+node_modules/
 .venv/
 venv/
-node_modules/
 
 # Logs and temp files
 *.log
@@ -31,3 +24,7 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
