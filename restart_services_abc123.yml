@@ -1,0 +1,22 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart the Apache service
+      ansible.builtin.service:
+        name: apache2
+        state: restarted
+      ignore_errors: yes
+
+    - name: Restart the Nginx service
+      ansible.builtin.service:
+        name: nginx
+        state: restarted
+      ignore_errors: yes
+
+    - name: Restart the SSH service
+      ansible.builtin.service:
+        name: ssh
+        state: restarted
+      ignore_errors: yes
