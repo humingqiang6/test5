@@ -1,6 +1,13 @@
 # Compiled and build artifacts
-*.sh
-Dja1kTm74V.sh
+*.pyc
+__pycache__/
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
