@@ -1,23 +1,19 @@
-# Images
-*.png
+# Dependencies
+node_modules/
 
-# R files
-*.R
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 .env.*
 
-# IDEs
+# Editors
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Logs and temp files
+# Original rules preserved
 *.log
-*.tmp
-*.swp
