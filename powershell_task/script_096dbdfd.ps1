@@ -1,0 +1,1 @@
+Get-Process > output_0147d146.txt
