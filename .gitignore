@@ -1,6 +1,6 @@
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+pycache/
 *.o
 *.obj
 dist/
@@ -25,6 +25,5 @@ node_modules/
 .vscode/
 .idea/
 
-# Backup and script files
-*backup*/
-*.sh
+# Original rules preserved
+*.log
