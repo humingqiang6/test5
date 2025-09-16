@@ -1,0 +1,62 @@
+# Makefile for C++ Project
+# Generated on September 16, 2025
+
+# Compiler settings
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -g -O2
+
+# Directory paths
+SRC_DIR = src
+BUILD_DIR = build
+TEST_DIR = tests
+
+# Executable names
+APP_NAME = hello_world
+TEST_NAME = test_runner
+
+# Find all source files
+SRCS = $(wildcard $(SRC_DIR)/*.cpp)
+TEST_SRCS = $(wildcard $(TEST_DIR)/*.cpp)
+
+# Generate object file names from source files
+OBJS = $(SRCS:$(SRC_DIR)/%.cpp=$(BUILD_DIR)/%.o)
+TEST_OBJS = $(TEST_SRCS:$(TEST_DIR)/%.cpp=$(BUILD_DIR)/%.o)
+
+# Default target
+all: build
+
+# Build the main application
+build: $(BUILD_DIR)/$(APP_NAME)
+
+$(BUILD_DIR)/$(APP_NAME): $(OBJS)
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+	@echo "Build completed successfully: $(APP_NAME)"
+
+# Compile source files to object files
+$(BUILD_DIR)/%.o: $(SRC_DIR)/%.cpp
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+# Build and run tests
+test: $(BUILD_DIR)/$(TEST_NAME)
+	@echo "Running tests..."
+	./$(BUILD_DIR)/$(TEST_NAME)
+
+$(BUILD_DIR)/$(TEST_NAME): $(TEST_OBJS)
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+	@echo "Test executable built: $(TEST_NAME)"
+
+# Compile test files to object files
+$(BUILD_DIR)/%.o: $(TEST_DIR)/%.cpp
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+# Clean build artifacts
+clean:
+	rm -rf $(BUILD_DIR)
+	@echo "Clean completed"
+
+# Phony targets (targets that don't represent files)
+.PHONY: all build test clean

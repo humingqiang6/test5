@@ -1,17 +1,21 @@
 # Compiled and build artifacts
-*.dart.js
-*.dart.js.map
-*.dart.tools
+*.o
+build/
 
 # Dependencies
-.dart_tool/
-.packages
-pubspec.lock
+node_modules/
+.venv/
+venv/
+julia-*/
+zig/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -21,3 +25,19 @@ pubspec.lock
 # Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Python-specific
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+dist/
+htmlcov/
+.coverage
+
+# Other common ignores
+coverage/
