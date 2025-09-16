@@ -1,27 +1,19 @@
-# Android Project
-*.apk
-*.aab
-*.ap_
-*.proguard
-*.pro
-*.keystore
-*.jks
+# Temporary and system files
+*.tmp
+*.log
+*.swp
+*.swo
 
-# Gradle
-.gradle/
-build/
-!gradle/wrapper/gradle-wrapper.jar
+# Environment files
+.env
+.env.local
+.env.*
 
-# IDE
-.idea/
-*.iml
-*.iws
-*.ipr
+# IDE and editor files
 .vscode/
-
-# OS
+.idea/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Original rules preserved
 *.log
