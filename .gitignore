@@ -1,5 +1,11 @@
 # Compiled and build artifacts
-*.asm
+*.pyc
+__pycache__/
+dist/
+build/
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
 *.log
@@ -9,7 +15,6 @@
 # Environment
 .env
 .env.local
-.env.*
 
 # Editors
 .vscode/
