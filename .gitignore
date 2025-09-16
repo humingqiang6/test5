@@ -7,16 +7,8 @@
 *.a
 *.out
 *.class
-*.jar
-*.war
-*.ear
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
-*.pyc
-*.pyo
-*.pyd
 dist/
 build/
 target/
@@ -26,9 +18,8 @@ target/
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
+julia-*/
+zig/
 
 # Logs and temp files
 *.log
@@ -36,13 +27,17 @@ venv/
 *.swp
 *.swo
 
-# Editors and IDEs
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
+*.code-workspace
 
-# System files
+# System
 .DS_Store
 Thumbs.db
-desktop.ini
+*.log
