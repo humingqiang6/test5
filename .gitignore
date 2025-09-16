@@ -1,24 +1,10 @@
 # Compiled and build artifacts
-*.aux
-*.log
-*.toc
-*.out
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.pl~
 
-# LaTeX specific
-*.bbl
-*.blg
-*.idx
-*.ilg
-*.ind
-*.lof
-*.lot
-*.nav
-*.snm
-*.vrb
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -28,9 +14,3 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
