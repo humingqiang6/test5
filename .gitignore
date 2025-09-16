@@ -1,10 +1,10 @@
-# Build artifacts
-*.json
+#Compiled and build artifacts
+*.php
 
-# Environment
+#Environment
 .env
 .env.local
 .env.*
 
-# IDE/Editor
+#Editors
 .vscode/
