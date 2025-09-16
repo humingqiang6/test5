@@ -1,27 +1,26 @@
-#Deployment and build artifacts
-*.yaml
-
-#Compiled and build artifacts
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
 dist/
 build/
 
-#Dependencies
+# Dependencies
+.venv/
+venv/
 node_modules/
 
-#Environment
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
