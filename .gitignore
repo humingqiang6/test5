@@ -1,15 +1,18 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
+*.dart.js
+*.dart.js.map
+*.dart.tools
+*.dart.vm.json
 build/
+dist/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+flutter/
+flutter/bin/cache/
 
 # Logs and temp files
 *.log
