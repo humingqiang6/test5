@@ -1,0 +1,53 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building the application...'
+                // Add your build commands here
+                // For example, for a Maven project:
+                // sh 'mvn clean package'
+                
+                // For a Node.js project:
+                // sh 'npm install'
+                // sh 'npm run build'
+                
+                // For a Python project:
+                // sh 'pip install -r requirements.txt'
+                // sh 'python setup.py build'
+            }
+        }
+        
+        stage('Test') {
+            steps {
+                echo 'Running tests...'
+                // Add your test commands here
+                // For example, for a Maven project:
+                // sh 'mvn test'
+                
+                // For a Node.js project:
+                // sh 'npm run test'
+                
+                // For a Python project:
+                // sh 'python -m pytest'
+            }
+            post {
+                always {
+                    echo 'Test stage completed'
+                    // Add test reporting if needed
+                    // junit 'target/surefire-reports/*.xml'
+                }
+            }
+        }
+    }
+    
+    post {
+        success {
+            echo 'Pipeline completed successfully!'
+        }
+        failure {
+            echo 'Pipeline failed!'
+        }
+    }
+}
