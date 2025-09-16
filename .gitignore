@@ -1,10 +1,14 @@
-# Compiled and build artifacts
-*.pyc
-dist/
-build/
+# Terraform
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+terraform.tfstate.d/
+terraform.tfstate.backup.d/
 
-# Dependencies
-vendor/
+# Compiled and build artifacts
+*.o
+*.obj
 
 # Logs and temp files
 *.log
@@ -14,6 +18,12 @@ vendor/
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
