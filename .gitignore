@@ -1,26 +1,33 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
+# Android-specific ignores
+*.apk
+*.aab
+*.ap_
+*.aab
+*.jar
+*.war
+*.ear
+*.class
+*.dex
+*.class files
+
+# Build artifacts
+android_app/build/
+android_app/.gradle/
+target/
 dist/
 build/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
+# IDE and editor files
+.idea/
+.vscode/
 *.swp
+*.swo
 
-# Environment
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
