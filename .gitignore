@@ -1,13 +1,3 @@
-# Terraform
-*.tfstate
-*.tfstate.backup
-*.tfvars
-*.tfvars.json
-terraform.tfstate
-terraform.tfstate.backup
-terraform.tfvars
-terraform.tfvars.json
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
