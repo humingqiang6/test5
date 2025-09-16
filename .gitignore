@@ -1,5 +1,4 @@
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
 dist/
@@ -23,3 +22,10 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
+*.log
