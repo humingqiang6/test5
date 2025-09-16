@@ -1,32 +1,17 @@
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
-*.pyc
-__pycache__/
-dist/
-build/
-target/
+# R project artifacts
+*.RData
+*.RHistory
+*.Rproj.user/
+.RData
+.RHistory
+.Rproj.user/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.m2/
-.gradle/
-
-# Logs and temp files
+# General temp and log files
 *.log
 *.tmp
 *.swp
-*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
@@ -34,8 +19,3 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.iml
-
-# OS generated
-.DS_Store
-Thumbs.db
