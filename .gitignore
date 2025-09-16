@@ -1,8 +1,7 @@
 # Compiled and build artifacts
-*.o
-*.obj
-dist/
-build/
+*.pyc
+__pycache__/
+*.h5
 
 # Dependencies
 .venv/
@@ -22,10 +21,3 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
