@@ -1,20 +1,20 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+*.ml.exe
+*.ml.cmx
+*.ml.cmi
+*.ml.cmo
+*.ml.cma
+*.ml.cmxa
+*.ml.o
+*.ml.a
+*.ml.obj
+*.ml.lib
+*.ml.dll
+*.ml.so
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+julia-*/
+zig/
 
 # Environment
 .env
@@ -24,3 +24,12 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System/Environment files
+.DS_Store
+Thumbs.db
