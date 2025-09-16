@@ -1,11 +1,26 @@
-# VBA project artifacts
-*.bas
-*.vba
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
 
-# Environment and logs
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.log
+.env.*
 
 # Editors
 .vscode/
+.idea/
