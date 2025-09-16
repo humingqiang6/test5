@@ -1,0 +1,2 @@
+This is a sample file that will be copied by the Ansible task.
+It contains some example content to demonstrate the copy operation.

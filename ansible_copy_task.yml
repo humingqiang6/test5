@@ -1,0 +1,10 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy source file to destination with random name
+      copy:
+        src: source_file.txt
+        dest: "/tmp/{{ random_filename }}"
+      vars:
+        random_filename: "n7QcWpUIeJ.txt"
