@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "data": {
+    "user": {
+      "id": 12345,
+      "username": "john_doe",
+      "email": "john.doe@example.com",
+      "profile": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "avatar": "https://example.com/avatars/john_doe.png",
+        "bio": "Software developer and tech enthusiast"
+      },
+      "preferences": {
+        "theme": "dark",
+        "language": "en",
+        "notifications": {
+          "email": true,
+          "push": false,
+          "sms": true
+        }
+      }
+    },
+    "posts": [
+      {
+        "id": 101,
+        "title": "My first post",
+        "content": "This is the content of my first post.",
+        "createdAt": "2023-01-15T08:30:00Z",
+        "tags": ["introduction", "personal"]
+      },
+      {
+        "id": 102,
+        "title": "Learning JSON",
+        "content": "Today I learned how to structure JSON data.",
+        "createdAt": "2023-01-20T14:45:00Z",
+        "tags": ["tutorial", "json", "backend"]
+      }
+    ],
+    "metadata": {
+      "totalPosts": 2,
+      "lastUpdated": "2023-01-20T14:45:00Z"
+    }
+  },
+  "message": "User data retrieved successfully"
+}
