@@ -1,3 +1,7 @@
+# Scraping scripts temp files
+scraping_scripts/*_3jfaua6k.txt
+scraping_scripts/*_8f9bb311.py
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
