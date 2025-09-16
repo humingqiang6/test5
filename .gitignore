@@ -1,25 +1,26 @@
-# R project artifacts
-*.pdf
-.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
 
-# Generated plot files
-r_plots/*.r
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Environment and logs
-.env
-.env.local
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# IDE and editor files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
