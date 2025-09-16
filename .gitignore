@@ -1,16 +1,40 @@
-# Temporal and system files
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+*.o
+
+# Dependency directories
+target/
+.gradle/
+
+# Logs and temp files
+*.log
 *.tmp
-.DS_Store
-Thumbs.db
+*.swp
+*.swo
 
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Log files
+# IDE/Editor files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
 *.log
-
-# Compiled and build artifacts
-*.html
-hello_world_*
